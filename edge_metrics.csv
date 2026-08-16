@@ -1,0 +1,3 @@
+Timestamp,Inference_Time_ms,FPS,CPU_Usage_percent,CPU_Temperature_C,RAM_Usage_GB,Model_Size_MB
+2026-05-21 00:21:35,31.17,32.09,5.0,47.7,2.06,6.85
+2026-05-21 00:21:47,43.05,23.23,7.75,46.6,1.97,6.85
